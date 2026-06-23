@@ -59,7 +59,7 @@ export const updatePlace = async (
             for (const note of body.notes ?? []) {
                 
                 if (!note.id) {
-                    console.log('inserting new note', note)
+                    
                     const [newPlaceNote] = await tx
                         .insert(schemas.placeNotes)
                         .values(placeNoteInsertSchema.parse(omit(note, ['id'])))
@@ -68,7 +68,7 @@ export const updatePlace = async (
                     updatedNotes.push(newPlaceNote)
                     
                 } else {
-                    console.log('updating existing note', note)
+                    
                     const notePayload = getUpdatePayload(
                         placeNoteUpdateSchema.parse(placeNotes), note, ['placeId'])
                     

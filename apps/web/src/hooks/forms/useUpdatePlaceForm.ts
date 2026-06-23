@@ -44,30 +44,7 @@ const useUpdatePlaceForm = (
             notes: (currentPlace?.notes ?? []).map(({ createdAt: _createdAt, updatedAt: _updatedAt, ...rest }) => rest),
         } as UpdatePlaceForm,
         validators: {
-            // onChange: updatePlaceFormSchema,
-            onChange: ({ value }) => {
-                console.log('Validating form value:', value)
-                const result = updatePlaceFormSchema.safeParse(value)
-                console.log('Zod parse result:', result)
-                if (!result.success)
-                    console.error('Validation errors:', result.error.issues)
-
-                // TanStack form v1 form-level validators must return `undefined`
-                // on success or a ValidationError shape on failure; returning the
-                // raw `safeParse` result object here was causing TanStack to treat
-                // *every* form as invalid, which is why clicking Update Place did
-                // nothing and `onSubmit` was never invoked.
-                return result.success ? undefined : result.error.flatten().fieldErrors
-            },
-            onSubmitAsync: async ({ value }) => {
-                console.log('Validating form value:', value)
-                const result = updatePlaceFormSchema.safeParse(value)
-                console.log('Zod parse result:', result)
-                if (!result.success)
-                    console.error('Validation errors:', result.error.issues)
-
-                return result.success ? undefined : result.error.flatten().fieldErrors
-            },
+            onChange: updatePlaceFormSchema,
         },
         // Bypass the internal `state.canSubmit` short-circuit in `_handleSubmit`
         // (form-core FormApi.cjs:508). When the dialog first mounts with

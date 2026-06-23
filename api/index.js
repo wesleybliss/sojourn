@@ -127632,11 +127632,9 @@ var updatePlace = async (req, res) => {
       const updatedNotes2 = [];
       for (const note of body.notes ?? []) {
         if (!note.id) {
-          console.log("inserting new note", note);
           const [newPlaceNote] = await tx.insert(placeNotes).values(placeNoteInsertSchema.parse(omit2(note, ["id"]))).returning();
           updatedNotes2.push(newPlaceNote);
         } else {
-          console.log("updating existing note", note);
           const notePayload = getUpdatePayload(
             placeNoteUpdateSchema.parse(placeNotes2),
             note,

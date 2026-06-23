@@ -95,12 +95,9 @@ const EditPlaceDialog = () => {
                         </Button>
                     </DialogClose>
                     <Button
-                        className={vm.isUpdatingPlace ? 'bg-red-500! opacity-50 cursor-not-allowed' : ''}
+                        className={vm.isUpdatingPlace ? 'opacity-50 cursor-not-allowed' : ''}
                         disabled={vm.isUpdatingPlace}
-                        onClick={(...args) => {
-                            console.log('wtffffff', args)
-                            return vm.form.handleSubmit(...args)
-                        }}>
+                        onClick={vm.form.handleSubmit}>
                         {vm.isUpdatingPlace && <Spinner data-icon="inline-start" />}
                         Update Place
                     </Button>
