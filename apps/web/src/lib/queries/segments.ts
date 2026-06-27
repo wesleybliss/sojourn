@@ -7,8 +7,9 @@ import {
     Trip,
     UpdateSegmentBody,
 } from '@repo/shared/types'
-import { fetchJSON } from '@repo/shared/utils/api'
 import { useMutation, UseMutationResult, useQueryClient } from '@tanstack/react-query'
+
+import { fetchTeamJSON } from '@/lib/queries/teamScopedApi'
 
 export const useCreateSegment = (): UseMutationResult<ApiResult<Segment | null>, Error, SegmentInsert, unknown> => {
     
@@ -16,7 +17,7 @@ export const useCreateSegment = (): UseMutationResult<ApiResult<Segment | null>,
     
     return useMutation({
         mutationFn: async ({ tripId, planId, ...segmentData }: SegmentInsert): Promise<ApiResult<Segment | null>> => {
-            return fetchJSON<Segment>(`trips/${tripId}/plans/${planId}/segments`, {
+            return fetchTeamJSON<Segment>(`trips/${tripId}/plans/${planId}/segments`, {
                 method: 'POST',
                 body: JSON.stringify(segmentData),
             })
@@ -41,7 +42,7 @@ export const useUpdateSegment = (): UseMutationResult<Segment | null, Error, Upd
             ...segmentData
         }: UpdateSegmentBody): Promise<Segment | null> => {
             
-            const data = await fetchJSON<Segment>(`trips/${tripId}/plans/${planId}/segments/${segmentId}`, {
+            const data = await fetchTeamJSON<Segment>(`trips/${tripId}/plans/${planId}/segments/${segmentId}`, {
                 method: 'PUT',
                 body: JSON.stringify(segmentData),
             })
@@ -120,7 +121,7 @@ export const useDeleteSegment = () => {
     
     return useMutation({
         mutationFn: async ({ tripId, planId, segmentId }: DeleteSegmentBody) => {
-            return fetchJSON<Segment>(`trips/${tripId}/plans/${planId}/segments/${segmentId}`, {
+            return fetchTeamJSON<Segment>(`trips/${tripId}/plans/${planId}/segments/${segmentId}`, {
                 method: 'DELETE',
             })
         },
@@ -137,7 +138,7 @@ export const useDeleteSegments = () => {
     
     return useMutation({
         mutationFn: async ({ tripId, planId, segmentIds }: DeleteSegmentsBody) => {
-            return fetchJSON<Segment>(`trips/${tripId}/plans/${planId}/segments`, {
+            return fetchTeamJSON<Segment>(`trips/${tripId}/plans/${planId}/segments`, {
                 method: 'DELETE',
                 body: JSON.stringify({ segmentIds }),
             })

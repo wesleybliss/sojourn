@@ -1,7 +1,8 @@
-import { fetchJSON, fetchWithAuth } from '@repo/shared/utils/api'
 import { ItemWithId } from '@shared/types/data.types'
 import { BackupTripsBody } from '@shared/types/mutations.types'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
+
+import { fetchTeamAuth, fetchTeamJSON } from '@/lib/queries/teamScopedApi'
 
 const idToInt = (obj: ItemWithId | null) => obj?.id ?? null
 
@@ -19,7 +20,7 @@ export const useBackupTrips = () => {
             else
                 body.tripId = tripId
             
-            const res = await fetchWithAuth('trips/backup', {
+            const res = await fetchTeamAuth('trips/backup', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(body),
@@ -66,7 +67,7 @@ export const useRestoreTrips = () => {
     
     return useMutation({
         mutationFn: async backupData => {
-            return fetchJSON('trips/restore', {
+            return fetchTeamJSON('trips/restore', {
                 method: 'POST',
                 body: JSON.stringify(backupData),
             })

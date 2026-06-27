@@ -124692,10 +124692,10 @@ var authorization = (options) => {
       } else if (needsTripAuth && tripId) {
         if (!teamId)
           return next(new HttpError_default(400, "Missing teamId"));
-        const result = await db_default.select().from(userTeams).innerJoin(trips, eq(trips.id, tripId)).innerJoin(teams, eq(teams.id, trips.teamId)).innerJoin(userTeams, eq(userTeams.teamId, teams.id)).where(
+        const result = await db_default.select().from(trips).innerJoin(teams, eq(teams.id, trips.teamId)).innerJoin(userTeams, eq(userTeams.teamId, teams.id)).where(
           and(
             eq(trips.id, tripId),
-            eq(teams.id, teamId),
+            eq(trips.teamId, teamId),
             eq(userTeams.userId, userId)
           )
         ).limit(1);

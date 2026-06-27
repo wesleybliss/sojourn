@@ -156,14 +156,13 @@ export const authorization = (options: AuthorizeOptions) => {
                 // Just trip: validate user has access to trip
                 const result = await db
                     .select()
-                    .from(schemas.userTeams)
-                    .innerJoin(schemas.trips, eq(schemas.trips.id, tripId))
+                    .from(schemas.trips)
                     .innerJoin(schemas.teams, eq(schemas.teams.id, schemas.trips.teamId))
                     .innerJoin(schemas.userTeams, eq(schemas.userTeams.teamId, schemas.teams.id))
                     .where(
                         and(
                             eq(schemas.trips.id, tripId),
-                            eq(schemas.teams.id, teamId),
+                            eq(schemas.trips.teamId, teamId),
                             eq(schemas.userTeams.userId, userId),
                         ),
                     )

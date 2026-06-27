@@ -1,0 +1,480 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:Wesley Bliss (TripIt)
+X-WR-CALDESC:TripIt Calendar
+X-PUBLISHED-TTL:PT15M
+PRODID:-//John Papaioannou/NONSGML Bennu 0.1//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:cee9557f-ab3d-9000-0001-0000168b9adb@tripit.com
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260608
+SUMMARY:Cartagena\, Colombia\, April 2026
+LOCATION:Cartagena\, Colombia
+GEO:10.39817;-75.49328
+TRANSP:TRANSPARENT
+DESCRIPTION:Wesley Bliss is in Cartagena\, Colombia from Apr 7 to Jun 7\, 
+ 2026\nView and/or edit details in TripIt : https://www.tripit.com/trip/sho
+ w?id=378247899\nTripIt - organize your travel at https://www.tripit.com\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260407T190400Z
+SUMMARY:B61533 JFK to CTG
+LOCATION:New York (JFK)
+UID:item-3d14eb84-02dc-9000-0003-00013e702b99@tripit.com
+DTSTART:20260407T135900Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nTue\, Apr 7\n9:59 AM EDT\n[Flight] JFK to CTG\n
+  \n\nJetBlue 1533\, Terminal 5\, Gate \n \n\n2:04 PM -05\nArrive Cartagena
+  (CTG)\nTerminal \, Gate \n \n\n \nTripIt - organize your travel at https:
+ //www.tripit.com
+GEO:10.39817;-75.49328
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-in: Airbnb - MaríaJose
+TRANSP:TRANSPARENT
+UID:item-6d7a7b30-aacc-9000-0003-00013e7e9e4d@tripit.com
+DTSTART:20260407T200000Z
+DTEND:20260407T210000Z
+LOCATION:Cra. 1 #46-12\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n3:00 PM -05\n[Lodging] Arrive Airbnb - MaríaJos
+ e\nCheck-In: 3:00pm\nCra. 1 #46-12\, Cartagena\, Bolívar\, Colombia\n‎+57 
+ 321 2086263\n \n\n \nTripIt - organize your travel at https://www.tripit.c
+ om
+GEO:10.4360219;-75.5366343
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-9511a9ce-edf1-9000-0003-00014204fe51@tripit.com
+DTSTART:20260428T200000Z
+DTEND:20260428T210000Z
+SUMMARY:Arrive Lodging
+LOCATION:Carrera 9\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nTue\, Apr 28\n3:00 PM -05\n[Lodging] Arrive Lod
+ ging\nCheck-In: 3:00pm\nCarrera 9\, Cartagena\, Bolívar\, Colombia\n‎+1 92
+ 8-274-3500\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4256577;-75.5471503
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-739f56c8-5036-9000-0003-000142252a8d@tripit.com
+DTSTART:20260428T200000Z
+DTEND:20260428T210000Z
+SUMMARY:Arrive Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n3:00 PM -05\n[Lodging] Arrive Lodging\nCheck-In
+ : 3:00pm\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-89114e13-e482-9000-0003-00013ea3bba1@tripit.com
+DTSTART:20260429T200000Z
+DTEND:20260429T210000Z
+SUMMARY:Arrive Lodging
+LOCATION:Carrera 9\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nWed\, Apr 29\n3:00 PM -05\n[Lodging] Arrive Lod
+ ging\nCheck-In: 3:00pm\nCarrera 9\, Cartagena\, Bolívar\, Colombia\n‎+1 92
+ 8-274-3500\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4256577;-75.5471503
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-2f407ae3-5a68-9000-0003-00013ea3bc7d@tripit.com
+DTSTART:20260429T200000Z
+DTEND:20260429T210000Z
+SUMMARY:Arrive Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n3:00 PM -05\n[Lodging] Arrive Lodging\nCheck-In
+ : 3:00pm\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-18bcda8d-8565-9000-0003-00013eb99499@tripit.com
+DTSTART:20260429T200000Z
+DTEND:20260429T210000Z
+SUMMARY:Arrive Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n3:00 PM -05\n[Lodging] Arrive Lodging\nCheck-In
+ : 3:00pm\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:item-adb9a891-6e23-9000-0003-0001429708b5@tripit.com
+DTSTART:20260505T000000Z
+DTEND:20260505T010000Z
+SUMMARY:Buena Vida Marisquería - Cartagena
+LOCATION:Calle del Porvenir #Esquina\, Cartagena de Indias\, Bolívar 13000
+ 1\, CO
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nMon\, May 4\n7:00 PM -05\n[Restaurant] Buena Vi
+ da Marisquería - Cartagena\nCalle del Porvenir #Esquina\, Cartagena de Ind
+ ias\, Bolívar 130001\, CO\n \n\n \nTripIt - organize your travel at https:
+ //www.tripit.com
+GEO:10.4252307;-75.5495776
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:item-0112fbc0-3bf7-9000-0003-0001429709ed@tripit.com
+DTSTART:20260505T000000Z
+DTEND:20260505T010000Z
+SUMMARY:Buena Vida Marisquería - Cartagena
+LOCATION:Calle del Porvenir #Esquina\, Cartagena de Indias\, Bolívar 13000
+ 1\, CO
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n7:00 PM -05\n[Restaurant] Buena Vida Marisquerí
+ a - Cartagena\nCalle del Porvenir #Esquina\, Cartagena de Indias\, Bolívar
+  130001\, CO\n \n\n \nTripIt - organize your travel at https://www.tripit.
+ com
+GEO:10.4252307;-75.5495776
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:item-d100454f-e174-9000-0003-000142a00205@tripit.com
+DTSTART:20260505T140000Z
+DTEND:20260505T150000Z
+SUMMARY:Casona Café Bar
+LOCATION:Carrera 7 #38152\, Cartagena de Indias\, Bolívar 130001\, CO
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nTue\, May 5\n9:00 AM -05\n[Restaurant] Casona C
+ afé Bar\nCarrera 7 #38152\, Cartagena de Indias\, Bolívar 130001\, CO\n \n
+ \n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4280288;-75.5482966
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-410a7aa8-1a93-9000-0003-00014204fe55@tripit.com
+DTSTART:20260505T160000Z
+DTEND:20260505T170000Z
+SUMMARY:Depart Lodging
+LOCATION:Carrera 9\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Lodging\nCheck-O
+ ut: 11:00am\nCarrera 9\, Cartagena\, Bolívar\, Colombia\n‎+1 928-274-3500\
+ n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4256577;-75.5471503
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-6ec09af4-ca94-9000-0003-000142252a91@tripit.com
+DTSTART:20260505T160000Z
+DTEND:20260505T170000Z
+SUMMARY:Depart Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Lodging\nCheck-O
+ ut: 11:00am\n \n\n \nTripIt - organize your travel at https://www.tripit.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:item-483f5050-a29c-9000-0003-000142a001b5@tripit.com
+DTSTART:20260506T140000Z
+DTEND:20260506T150000Z
+SUMMARY:Casona Café Bar
+LOCATION:Carrera 7 #38152\, Cartagena de Indias\, Bolívar 130001\, CO
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nWed\, May 6\n9:00 AM -05\n[Restaurant] Casona C
+ afé Bar\nCarrera 7 #38152\, Cartagena de Indias\, Bolívar 130001\, CO\n \n
+ \n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4280288;-75.5482966
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-16ee06fb-a8d7-9000-0003-00013ea3bba5@tripit.com
+DTSTART:20260506T160000Z
+DTEND:20260506T170000Z
+SUMMARY:Depart Lodging
+LOCATION:Carrera 9\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Lodging\nCheck-O
+ ut: 11:00am\nCarrera 9\, Cartagena\, Bolívar\, Colombia\n‎+1 928-274-3500\
+ n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:10.4256577;-75.5471503
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-3152cc54-9b16-9000-0003-00013ea3bc85@tripit.com
+DTSTART:20260506T160000Z
+DTEND:20260506T170000Z
+SUMMARY:Depart Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Lodging\nCheck-O
+ ut: 11:00am\n \n\n \nTripIt - organize your travel at https://www.tripit.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+TRANSP:TRANSPARENT
+UID:item-1268b279-3967-9000-0003-00013eb9949d@tripit.com
+DTSTART:20260506T160000Z
+DTEND:20260506T170000Z
+SUMMARY:Depart Lodging
+LOCATION:
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Lodging\nCheck-O
+ ut: 11:00am\n \n\n \nTripIt - organize your travel at https://www.tripit.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-out: Airbnb - MaríaJose
+TRANSP:TRANSPARENT
+UID:item-02911b3a-3011-9000-0003-00013e7e9e51@tripit.com
+DTSTART:20260507T170000Z
+DTEND:20260507T180000Z
+LOCATION:Cra. 1 #46-12\, Cartagena\, Bolívar\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nThu\, May 7\n12:00 PM -05\n[Lodging] Depart Air
+ bnb - MaríaJose\nCheck-Out: 12:00pm\nCra. 1 #46-12\, Cartagena\, Bolívar\,
+  Colombia\n‎+57 321 2086263\n \n\n \nTripIt - organize your travel at http
+ s://www.tripit.com
+GEO:10.4360219;-75.5366343
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-in: Airbnb - Silvana
+TRANSP:TRANSPARENT
+UID:item-4b4f51f5-c7e3-9000-0003-0001410d5afd@tripit.com
+DTSTART:20260507T200000Z
+DTEND:20260507T210000Z
+LOCATION:Cl. 19 #5-20\, Santa Fé\, Bogotá\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n3:00 PM -05\n[Lodging] Arrive Airbnb - Silvana\
+ nCheck-In: 3:00pm\nCl. 19 #5-20\, Santa Fé\, Bogotá\, Colombia\n‎+57 317 5
+ 182801\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:4.5729639;-74.0896896
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260607T162700Z
+SUMMARY:JA5168 BOG to CTG
+LOCATION:Bogota (BOG)
+UID:item-93c31183-ddb7-9000-0003-000143b792d5@tripit.com
+DTSTART:20260607T145000Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\nSun\, Jun 7\n9:50 AM -05\n[Flight] BOG to CTG\n
+  \n\nJetSmart Chile 5168\, Terminal \, Gate \n \n\n11:27 AM -05\nArrive Ca
+ rtagena (CTG)\nTerminal \, Gate \n \n\n \nTripIt - organize your travel at
+  https://www.tripit.com
+GEO:10.39817;-75.49328
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260607T162700Z
+SUMMARY:JA5168 BOG to CTG
+LOCATION:Bogota (BOG)
+UID:item-ad537682-0002-9000-0003-000143b792d9@tripit.com
+DTSTART:20260607T145000Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n9:50 AM -05\n[Flight] BOG to CTG\n \n\nJetSmart
+  Chile 5168\, Terminal \, Gate \n \n\n11:27 AM -05\nArrive Cartagena (CTG)
+ \nTerminal \, Gate \n \n\n \nTripIt - organize your travel at https://www.
+ tripit.com
+GEO:10.39817;-75.49328
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-out: Airbnb - Silvana
+TRANSP:TRANSPARENT
+UID:item-7c972f88-a160-9000-0003-0001410d5b01@tripit.com
+DTSTART:20260607T160000Z
+DTEND:20260607T170000Z
+LOCATION:Cl. 19 #5-20\, Santa Fé\, Bogotá\, Colombia
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/378247899\n \n\n11:00 AM -05\n[Lodging] Depart Airbnb - Silvana
+ \nCheck-Out: 11:00am\nCl. 19 #5-20\, Santa Fé\, Bogotá\, Colombia\n‎+57 31
+ 7 5182801\n \n\n \nTripIt - organize your travel at https://www.tripit.com
+GEO:4.5729639;-74.0896896
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:7d24bed6-4f2b-9000-0001-000016bcf226@tripit.com
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260612
+SUMMARY:Cartagena\, Colombia\, June 2026
+LOCATION:Cartagena\, Colombia
+GEO:10.39817;-75.49328
+TRANSP:TRANSPARENT
+DESCRIPTION:Wesley Bliss is in Cartagena\, Colombia from Jun 9 to 11\, 202
+ 6\nView and/or edit details in TripIt : https://www.tripit.com/trip/show?i
+ d=381481510\nTripIt - organize your travel at https://www.tripit.com\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-in: Sofitel Baru Cartagena Beach Resort
+TRANSP:TRANSPARENT
+UID:item-0943aec1-eba7-9000-0003-000143b790c5@tripit.com
+DTSTART:20260609T200000Z
+DTEND:20260609T210000Z
+LOCATION:KM 7 Sector\, Porto Nao Cartagena Colombia\, 130017
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\nTue\, Jun 9\n3:00 PM -05\n[Lodging] Arrive Sofi
+ tel Baru Cartagena Beach Resort\nCheck-In: 3:00pm\nKM 7 Sector\, Porto Nao
+  Cartagena Colombia\, 130017\n+57-56-504700\n \n\n \nTripIt - organize you
+ r travel at https://www.tripit.com
+GEO:10.256969;-75.609718
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-in: Sofitel Baru Cartagena Beach Resort
+TRANSP:TRANSPARENT
+UID:item-43c1570d-d3e0-9000-0003-0001445e0e15@tripit.com
+DTSTART:20260609T200000Z
+DTEND:20260609T210000Z
+LOCATION:KM 7 Sector\, Porto Nao Cartagena Colombia\, 130017
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\n3:00 PM -05\n[Lodging] Arrive Sofitel Baru Cart
+ agena Beach Resort\nCheck-In: 3:00pm\nKM 7 Sector\, Porto Nao Cartagena Co
+ lombia\, 130017\n+57-56-504700\n \n\n \nTripIt - organize your travel at h
+ ttps://www.tripit.com
+GEO:10.256969;-75.609718
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-out: Sofitel Baru Cartagena Beach Resort
+TRANSP:TRANSPARENT
+UID:item-606d4fef-8865-9000-0003-0001445e0e19@tripit.com
+DTSTART:20260610T160000Z
+DTEND:20260610T170000Z
+LOCATION:KM 7 Sector\, Porto Nao Cartagena Colombia\, 130017
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\nWed\, Jun 10\n11:00 AM -05\n[Lodging] Depart So
+ fitel Baru Cartagena Beach Resort\nCheck-Out: 11:00am\nKM 7 Sector\, Porto
+  Nao Cartagena Colombia\, 130017\n+57-56-504700\n \n\n \nTripIt - organize
+  your travel at https://www.tripit.com
+GEO:10.256969;-75.609718
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-out: Sofitel Baru Cartagena Beach Resort
+TRANSP:TRANSPARENT
+UID:item-fd590d8d-9222-9000-0003-000143b790cd@tripit.com
+DTSTART:20260610T170000Z
+DTEND:20260610T180000Z
+LOCATION:KM 7 Sector\, Porto Nao Cartagena Colombia\, 130017
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\n12:00 PM -05\n[Lodging] Depart Sofitel Baru Car
+ tagena Beach Resort\nCheck-Out: 12:00pm\nKM 7 Sector\, Porto Nao Cartagena
+  Colombia\, 130017\n+57-56-504700\n \n\n \nTripIt - organize your travel a
+ t https://www.tripit.com
+GEO:10.256969;-75.609718
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-in: Mood Matuna Hotel Cartagena
+TRANSP:TRANSPARENT
+UID:item-e08165f0-f177-9000-0003-00014515da71@tripit.com
+DTSTART:20260610T200000Z
+DTEND:20260610T210000Z
+LOCATION:Cra. 9a #32\, La Matuna Cartagena Colombia\, 130001
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\n3:00 PM -05\n[Lodging] Arrive Mood Matuna Hotel
+  Cartagena\nCheck-In: 3:00pm\nCra. 9a #32\, La Matuna Cartagena Colombia\,
+  130001\n+57-3137915545\n \n\n \nTripIt - organize your travel at https://
+ www.tripit.com
+GEO:10.4237015;-75.5469545
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:item-a86bc1a6-ccfc-9000-0003-000145286f49@tripit.com
+DTSTART:20260611T000000Z
+DTEND:20260611T010000Z
+SUMMARY:RESTAURANTE CANDÉ Cocina 100% Cartagenera
+LOCATION:Calle de la Serrezuela #No 39-02\, Cartagena de Indias\, Bolívar 
+ 130001\, CO
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\n7:00 PM -05\n[Restaurant] RESTAURANTE CANDÉ Coc
+ ina 100% Cartagenera\nCalle de la Serrezuela #No 39-02\, Cartagena de Indi
+ as\, Bolívar 130001\, CO\n \n\n \nTripIt - organize your travel at https:/
+ /www.tripit.com
+GEO:10.4282313;-75.5457949
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+SUMMARY:Check-out: Mood Matuna Hotel Cartagena
+TRANSP:TRANSPARENT
+UID:item-4076d540-6495-9000-0003-00014515da75@tripit.com
+DTSTART:20260611T170000Z
+DTEND:20260611T180000Z
+LOCATION:Cra. 9a #32\, La Matuna Cartagena Colombia\, 130001
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/381481510\n \n\nThu\, Jun 11\n12:00 PM -05\n[Lodging] Depart Mo
+ od Matuna Hotel Cartagena\nCheck-Out: 12:00pm\nCra. 9a #32\, La Matuna Car
+ tagena Colombia\, 130001\n+57-3137915545\n \n\n \nTripIt - organize your t
+ ravel at https://www.tripit.com
+GEO:10.4237015;-75.5469545
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+UID:231c62d2-c947-9000-0001-000016d389de@tripit.com
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:Medellin\, Colombia\, July 2026
+LOCATION:Medellin\, Colombia
+GEO:6.245;-75.57151
+TRANSP:TRANSPARENT
+DESCRIPTION:Wesley Bliss is in Medellin\, Colombia from Jul 18\, 2026\nVie
+ w and/or edit details in TripIt : https://www.tripit.com/trip/show?id=3829
+ 62142\nTripIt - organize your travel at https://www.tripit.com\n
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260718T184000Z
+SUMMARY:AA2905 CMH to PHL
+LOCATION:Columbus (CMH)
+UID:item-f534b345-d330-9000-0003-0001462358cd@tripit.com
+DTSTART:20260718T170100Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/382962142\n \n\nSat\, Jul 18\n1:01 PM EDT\n[Flight] CMH to PHL\
+ n \n\nAmerican Airlines 2905\, Terminal \, Gate \n \n\n2:40 PM EDT\nArrive
+  Philadelphia (PHL)\nTerminal \, Gate \, 1h\, 45m layover\n \n\n \nTripIt 
+ - organize your travel at https://www.tripit.com
+GEO:39.95238;-75.16362
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260718T232700Z
+SUMMARY:AA3306 PHL to MIA
+LOCATION:Philadelphia (PHL)
+UID:item-28bc29f5-230e-9000-0003-0001462358d1@tripit.com
+DTSTART:20260718T202500Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/382962142\n \n\n4:25 PM EDT\n[Flight] PHL to MIA\n \n\nAmerican
+  Airlines 3306\, Terminal \, Gate \n \n\n7:27 PM EDT\nArrive Miami (MIA)\n
+ Terminal \, Gate \, 1h\, 48m layover\n \n\n \nTripIt - organize your trave
+ l at https://www.tripit.com
+GEO:25.77427;-80.19366
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260626T211822Z
+DTEND:20260719T044800Z
+SUMMARY:AA923 MIA to MDE
+LOCATION:Miami (MIA)
+UID:item-d171d002-cd3f-9000-0003-0001462358d5@tripit.com
+DTSTART:20260719T011500Z
+DESCRIPTION:View and/or edit details in TripIt : https://www.tripit.com/tr
+ ip/show/id/382962142\n \n\n9:15 PM EDT\n[Flight] MIA to MDE\n \n\nAmerican
+  Airlines 923\, Terminal \, Gate \n \n\n11:48 PM -05\nArrive Medellin (MDE
+ )\nTerminal \, Gate \n \n\n \nTripIt - organize your travel at https://www
+ .tripit.com
+GEO:6.245;-75.57151
+END:VEVENT
+END:VCALENDAR

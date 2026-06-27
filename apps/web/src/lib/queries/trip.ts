@@ -4,6 +4,7 @@ import { Trip } from '@shared/types/database.types'
 import { CreateTripBody, UpdateTripBody } from '@shared/types/mutations.types'
 import { keepPreviousData, useMutation, UseMutationResult, useQuery, useQueryClient } from '@tanstack/react-query'
 
+import { fetchTeamJSON } from '@/lib/queries/teamScopedApi'
 import { updateItemArray } from '@/lib/storeUtils'
 import * as store from '@/store'
 
@@ -18,7 +19,7 @@ export const useTripQuery = (tripId: ID) => useQuery({
         
         try {
             
-            const result = await fetchJSON<Trip>(`trips/${tripId}?withDetails=true`)
+            const result = await fetchTeamJSON<Trip>(`trips/${tripId}?withDetails=true`)
             
             // @todo need to handle this better
             if (result.data !== null)
@@ -51,7 +52,7 @@ export const useCreateTripMutation = (): UseMutationResult<ApiResult<Trip | null
     
     return useMutation({
         mutationFn: async (tripData: CreateTripBody) => {
-            return await fetchJSON<Trip | null>('trips', {
+            return await fetchJSON<Trip | null>(`${tripData.teamId}/trips`, {
                 method: 'POST',
                 body: JSON.stringify(tripData),
             })
@@ -69,7 +70,7 @@ export const useUpdateTrip = () => {
     
     return useMutation({
         mutationFn: async ({ id, ...tripData }: UpdateTripBody) => {
-            return fetchJSON<Trip | null>(`trips/${id}`, {
+            return fetchTeamJSON<Trip | null>(`trips/${id}`, {
                 method: 'PUT',
                 body: JSON.stringify(tripData),
             })
@@ -89,7 +90,7 @@ export const useDeleteTripMutation = () => {
     
     return useMutation({
         mutationFn: async (tripId: ID) => {
-            await fetchJSON<Trip>(`trips/${tripId}`, {
+            await fetchTeamJSON<Trip>(`trips/${tripId}`, {
                 method: 'DELETE',
             })
         },
@@ -121,7 +122,7 @@ export const useShuffleTripCoverPhoto = (): UseMutationResult<
                 return { data: null, error: 'Failed to fetch new trip cover photo' } as ApiResult<Trip>
             }
             
-            const result = await fetchJSON<Trip | null>(`trips/${tripId}`, {
+            const result = await fetchTeamJSON<Trip | null>(`trips/${tripId}`, {
                 method: 'PUT',
                 body: JSON.stringify({
                     coverImageUrl: photoResult.data.data,

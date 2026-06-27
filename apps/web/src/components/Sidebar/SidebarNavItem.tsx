@@ -26,12 +26,12 @@ const SidebarNavItem = memo(({
     item,
     isSidebarExpanded,
 }: SidebarNavItemProps) => {
-    
     const pathname = usePathname()
     
-    const isActive = item.href === '/'
-        ? pathname === '/'
-        : pathname?.startsWith(item.href)
+    // Match exact pathname or any sub-route (item.href + '/...').
+    // This avoids e.g. '/1/places' incorrectly matching '/1/' (trips home).
+    const isActive = pathname === item.href
+        || Boolean(pathname?.startsWith(`${item.href}/`))
     
     const Icon = item.icon
     

@@ -1,15 +1,16 @@
-import { fetchJSON } from '@repo/shared/utils/api'
 import { ApiResult, ID } from '@shared/types/data.types'
 import { Plan } from '@shared/types/database.types'
 import { ClonePlanBody, CreatePlanBody, DeletePlanBody, UpdatePlanBody } from '@shared/types/mutations.types'
 import { keepPreviousData, useMutation, UseMutationResult, useQuery, useQueryClient } from '@tanstack/react-query'
+
+import { fetchTeamJSON } from '@/lib/queries/teamScopedApi'
 
 const plansQueryKey = (tripId: ID, exclusive = false) =>
     exclusive ? [tripId] : ['trips', tripId, 'plans']
 
 export const usePlansQuery = (tripId: ID, opts = {}) => useQuery({
     queryKey: plansQueryKey(tripId),
-    queryFn: () => fetchJSON(`trips/${tripId}/plans`),
+    queryFn: () => fetchTeamJSON(`trips/${tripId}/plans`),
     enabled: !!tripId,
     placeholderData: keepPreviousData,
     ...opts,
@@ -17,7 +18,7 @@ export const usePlansQuery = (tripId: ID, opts = {}) => useQuery({
 
 export const usePlanQuery = (tripId: ID, planId: ID, opts = {}) => useQuery({
     queryKey: ['plans', planId],
-    queryFn: () => fetchJSON(`trips/${tripId}/plans/${planId}`),
+    queryFn: () => fetchTeamJSON(`trips/${tripId}/plans/${planId}`),
     enabled: !!planId,
     placeholderData: keepPreviousData,
     ...opts,
@@ -29,7 +30,7 @@ export const useCreatePlan = (): UseMutationResult<ApiResult<Plan | null>, Error
     
     return useMutation({
         mutationFn: async ({ tripId, ...planData }: CreatePlanBody) => {
-            return fetchJSON<Plan>('trips/${tripId}/plans', {
+            return fetchTeamJSON<Plan>(`trips/${tripId}/plans`, {
                 method: 'POST',
                 body: JSON.stringify({ tripId, ...planData }),
             })
@@ -50,14 +51,14 @@ export const useUpdatePlan = (): UseMutationResult<ApiResult<Plan | null>, Error
     
     return useMutation({
         mutationFn: async ({ tripId, planId, ...planData }: UpdatePlanBody) => {
-            return fetchJSON<Plan>(`trips/${tripId}/plans/${planId}`, {
+            return fetchTeamJSON<Plan>(`trips/${tripId}/plans/${planId}`, {
                 method: 'PUT',
                 body: JSON.stringify(planData),
             })
         },
-        onSuccess: (_data: ApiResult<Plan | null>, _variables) => {
+        onSuccess: (_data: ApiResult<Plan | null>, variables) => {
             // @todo do something with _data
-            queryClient.invalidateQueries({ queryKey: ['trip', 'trips'] })
+            queryClient.invalidateQueries({ queryKey: ['trip', variables.tripId] })
         },
     })
     
@@ -69,7 +70,7 @@ export const useDeletePlan = () => {
     
     return useMutation({
         mutationFn: async ({ tripId, planId }: DeletePlanBody) => {
-            return fetchJSON<Plan>(`trips/${tripId}/plans/${planId}`, {
+            return fetchTeamJSON<Plan>(`trips/${tripId}/plans/${planId}`, {
                 method: 'DELETE',
             })
         },
@@ -86,7 +87,7 @@ export const useClonePlan = () => {
     
     return useMutation({
         mutationFn: async ({ tripId, planId }: ClonePlanBody) => {
-            return fetchJSON<Plan>(`trips/${tripId}/plans/${planId}/clone`, {
+            return fetchTeamJSON<Plan>(`trips/${tripId}/plans/${planId}/clone`, {
                 method: 'POST',
             })
         },

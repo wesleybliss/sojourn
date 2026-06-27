@@ -17,7 +17,6 @@ export const getTrip = async (
     req: Request,
     res: Response,
 ): Promise<void> => {
-    
     const { teamId, tripId } = paramsSchema.parse(req.params)
     const { withDetails } = querySchema.parse(req.query)
     
