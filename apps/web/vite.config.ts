@@ -3,10 +3,16 @@ import { fileURLToPath } from 'node:url'
 
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import dotenv from 'dotenv'
+import { nitro } from 'nitro/vite'
 import { defineConfig, loadEnv } from 'vite'
 
 const rootDir = fileURLToPath(new URL('.', import.meta.url))
 const repoRoot = fileURLToPath(new URL('../..', import.meta.url))
+const serverDir = path.resolve(repoRoot, 'server')
+
+dotenv.config({ path: path.join(repoRoot, '.env') })
+dotenv.config()
 
 const publicEnvKeys = [
     'VITE_DEBUG_ENABLED',
@@ -39,7 +45,23 @@ export default defineConfig(({ mode }) => {
                 '../../packages/shared/src/!**!/!*.{html,js,ts,jsx,tsx}',
             ],*/
         }),
+        nitro(),
     ],
+    nitro: {
+        serverDir,
+        // `@api` points at the API sources. The web client never imports it,
+        // so sharing it globally (nitro aliases apply to every environment)
+        // cannot collide with the client's `@/` alias above. This mirrors
+        // the guide project, which uses distinct `@` (web) / `@api` prefixes.
+        alias: {
+            '@api': path.resolve(repoRoot, 'apps/api/src'),
+            '#handlers': path.resolve(repoRoot, 'apps/api/src/handlers'),
+            '#api': path.resolve(repoRoot, 'apps/api/api'),
+        },
+        ...(process.env.VERCEL
+            ? { preset: 'vercel', output: { dir: path.join(repoRoot, '.vercel', 'output') } }
+            : {}),
+    },
         resolve: {
             alias: [
                 {

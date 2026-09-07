@@ -1,9 +1,8 @@
+import * as middleware from '@api/middleware'
+import * as routes from '@api/routes'
 import compression from 'compression'
 import cors from 'cors'
 import express from 'express'
-
-import * as middleware from '@/middleware'
-import * as routes from '@/routes'
 
 const app = express()
 
@@ -19,7 +18,6 @@ app.use(express.json())
 app.use(express.urlencoded({ extended: true }))
 
 app.use(middleware.logger)
-app.use(middleware.globalErrorHandler)
 
 app.set('trust proxy', true)
 
@@ -33,5 +31,9 @@ app.use('/api/:teamId/trips/:tripId/plans/:planId/segments', routes.segments)
 app.use('/api/:teamId/places', routes.places)
 app.use('/api/cities', routes.geonamesCities)
 app.use('/api/utils', routes.utilities)
+
+// Error handler must come last so route errors never escape the app.
+// (Escaped errors lose their status code when the app runs inside Nitro.)
+app.use(middleware.globalErrorHandler)
 
 export default app

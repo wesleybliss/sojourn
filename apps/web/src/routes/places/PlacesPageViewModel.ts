@@ -89,7 +89,7 @@ const usePlacesPageViewModel = (): TPlacesPageViewModel => {
     
     const { data: placesData, isLoading } = usePlacesQuery(currentTeamId)
     
-    const updatePlace = useUpdatePlace()
+    const updatePlace = useUpdatePlace(currentTeamId)
     const createPlace = useCreatePlace(currentTeamId)
     const deletePlacesMutation = useDeletePlaces(currentTeamId)
     

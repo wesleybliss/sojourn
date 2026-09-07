@@ -111,6 +111,10 @@ export default [
         ignores: [
             'dist/**',
             '**/dist/**',
+            '.output/**',
+            '**/.output/**',
+            '.vercel/**',
+            '**/.vercel/**',
             'build/**',
             'node_modules/**',
             'apps/api/node_modules/**',
@@ -118,7 +122,6 @@ export default [
             'apps/web/vite.config.ts',
             'apps/web/src/components/ui/**',
             'task/**',
-            'apps/api/build.js',
         ],
     },
     {

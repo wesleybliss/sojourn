@@ -1,7 +1,7 @@
+import { createUser, getUser } from '@api/handlers/auth'
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import { createUser, getUser } from '@/handlers/auth'
-import * as middleware from '@/middleware'
 import { asyncHandler } from '#handlers/utils/asyncHandler'
 
 const router = express.Router()

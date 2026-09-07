@@ -318,7 +318,7 @@ export const getUpdatePayload = <T extends Record<string, unknown>>(
 }
 
 export const convertStringDates = <
-    T extends Record<string, string | number | Date | Dayjs | null | undefined>,
+    T extends Record<string, string | number | Date | Dayjs | boolean | null | undefined>,
 >(
     obj: T,
     keys: Array<keyof T> = [],
@@ -330,7 +330,13 @@ export const convertStringDates = <
         
         if (clone[key]) {
             
-            const date = dayjs(clone[key])
+            const value = clone[key]
+            
+            // Booleans may exist elsewhere in the object but are never valid dates.
+            if (typeof value === 'boolean')
+                throw new Error(`convertStringDates: Invalid date format for key ${key.toString()}`)
+            
+            const date = dayjs(value)
             
             if (date.isValid())
                 (clone as Record<keyof T, Date>)[key] = date.toDate()

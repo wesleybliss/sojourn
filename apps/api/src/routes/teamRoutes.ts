@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { createTeam } from '#handlers/teams/createTeam'
 import { deleteTeam } from '#handlers/teams/deleteTeam'
 import { getTeam } from '#handlers/teams/getTeam'

@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { createSegment } from '#handlers/segments/createSegment'
 import { deleteSegment } from '#handlers/segments/deleteSegment'
 import { deleteSegments } from '#handlers/segments/deleteSegments'

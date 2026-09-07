@@ -1,0 +1,32 @@
+{
+    "extends": "../tsconfig.base.json",
+    "compilerOptions": {
+        "tsBuildInfoFile": "./node_modules/.cache/tsbuildinfo/server.tsbuildinfo",
+        "noEmit": true,
+        "target": "ES2023",
+        "lib": ["ES2024"],
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "resolveJsonModule": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "types": ["node"],
+        "paths": {
+            "@api/*": ["../apps/api/src/*"],
+            "#handlers/*": ["../apps/api/src/handlers/*.ts"],
+            "#api/*": ["../apps/api/api/*.ts"],
+            "@shared/*": ["../packages/shared/src/*"],
+            "@shared": ["../packages/shared/src/index.ts"],
+            "@repo/shared": ["../packages/shared/src/index.ts"],
+            "@repo/shared/*": ["../packages/shared/src/*"]
+        }
+    },
+    "include": ["."],
+    "references": [{ "path": "../packages/shared" }]
+}

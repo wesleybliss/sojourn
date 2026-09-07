@@ -27,8 +27,12 @@ export const globalErrorHandler = (err: Error, _req: Request, res: Response, _ne
     
     console.error(err)
     
-    res.status(500).json({
-        error: 'Internal Server Error',
+    // Must be registered after all routes so errors never escape the app.
+    // (Escaped errors lose their status code when the app runs inside Nitro.)
+    const status = err instanceof HttpError ? err.status : 500
+    
+    res.status(status).json({
+        error: err.message || 'Internal Server Error',
     })
     
 }

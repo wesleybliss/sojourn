@@ -36,7 +36,7 @@ const EditPlaceDialogViewModel = (): TEditPlaceDialogViewModel => {
     
     const [isUpdatingPlace, setIsUpdatingPlace] = useState(false)
     
-    const updatePlaceMutation = useUpdatePlace()
+    const updatePlaceMutation = useUpdatePlace(currentTeamId)
     
     const onCancel = () => setUpdatePlaceDialogPlace(null)
     
@@ -51,7 +51,6 @@ const EditPlaceDialogViewModel = (): TEditPlaceDialogViewModel => {
             const payload = {
                 ...value,
                 id: updatePlaceDialogPlace.id,
-                teamId: currentTeamId,
                 // `placeNoteFormSchema` omits auto-managed `createdAt` / `updatedAt`
                 // (Postgres applies them via `defaultNow()` per row, and the API
                 // handler lets Drizzle fill them in). The form value carries `id`

@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { getGeonamesCities } from '#handlers/geonamesCities/getGeonamesCities'
 import { getGeonamesCity } from '#handlers/geonamesCities/getGeonamesCity'
 import { searchGeonamesCities } from '#handlers/geonamesCities/searchGeonamesCities'

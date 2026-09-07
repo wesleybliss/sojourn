@@ -22,8 +22,7 @@
         "inlineSourceMap": false,
         "inlineSources": false,
         "paths": {
-            "@/*": ["./src/*"],
-            "@api/*": ["./api/*"],
+            "@api/*": ["./src/*"],
             "#handlers/*": ["./src/handlers/*.ts"],
             "#api/*": ["./api/*.ts"],
             "@repo/shared": ["../../packages/shared/src/index.ts"],

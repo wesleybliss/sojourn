@@ -3,5 +3,5 @@
     "watch": [".", "../../packages/shared"],
     "ext": "*.ts",
     "ignore": ["**/.vercel/**"],
-    "exec": "pnpm build && pnpm start"
+    "exec": "pnpm start"
 }

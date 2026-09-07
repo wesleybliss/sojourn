@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { asyncHandler } from '#handlers/utils/asyncHandler'
 import { getRandomPhoto } from '#handlers/utils/getRandomPhoto'
 

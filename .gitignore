@@ -9,6 +9,7 @@ lerna-debug.log*
 
 node_modules
 dist
+.output
 dist-ssr
 *.local
 
@@ -35,7 +36,10 @@ default-wal
 .next/
 db-wal
 backups/
+# Nitro / Vercel build output
 .vercel
+# Legacy esbuild API bundle output (removed by Nitro migration — do not commit)
+api/
 .env*.local
 
 apps/api/src/data

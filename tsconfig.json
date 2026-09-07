@@ -9,7 +9,6 @@
     },
     "references": [
         { "path": "./apps/web/tsconfig.web.json" },
-        { "path": "./apps/web/tsconfig.api.json" },
         { "path": "./packages/shared" }
     ],
     "include": [

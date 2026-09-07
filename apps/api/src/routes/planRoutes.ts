@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { clonePlan } from '#handlers/plans/clonePlan'
 import { createPlan } from '#handlers/plans/createPlan'
 import { deletePlan } from '#handlers/plans/deletePlan'

@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { clearAll } from '#handlers/debug/clearAll'
 import { uploadBlob } from '#handlers/debug/storage/uploadBlob'
 import { asyncHandler } from '#handlers/utils/asyncHandler'

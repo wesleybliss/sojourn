@@ -23,7 +23,7 @@ export const placeUpdateSchema = createUpdateSchema(schemas.places).extend({
         placeNoteUpdateSchema.extend({
             id: z.coerce.number(),
         }),
-    ])),
+    ])).optional(),
 })
 export type Place = InferSelectModel<typeof schemas.places> & {
     notes?: InferSelectModel<typeof schemas.placeNotes>[]

@@ -44,7 +44,7 @@ export const usePlacesQuery = (teamId: ID | null, opts = {}) => {
     
 }
 
-export const useUpdatePlace = (): UseMutationResult<
+export const useUpdatePlace = (teamId: ID | null): UseMutationResult<
     ApiResult<Place | null>,
     Error,
     UpdatePlaceMutationBody,
@@ -54,7 +54,7 @@ export const useUpdatePlace = (): UseMutationResult<
     const queryClient = useQueryClient()
     
     return useMutation({
-        mutationFn: async ({ id, teamId, ...placeData }: UpdatePlaceMutationBody) => {
+        mutationFn: async ({ id, ...placeData }: UpdatePlaceMutationBody) => {
             
             if (!id)
                 throw new Error('useUpdatePlace: id is required')

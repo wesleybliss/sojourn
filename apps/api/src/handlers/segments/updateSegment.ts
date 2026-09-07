@@ -29,7 +29,7 @@ export const updateSegment = async (
         const segmentData = req.body
         const { cascadeEnabled } = segmentData
         
-        let payload = getUpdatePayload(segment, segmentData, ['tripId', 'planId', 'cascadeEnabled'])
+        let payload = getUpdatePayload(segment, segmentData, ['tripId', 'planId'])
         
         payload = convertStringDates(payload, ['startDate', 'endDate'])
         

@@ -1,6 +1,6 @@
+import * as middleware from '@api/middleware'
 import express from 'express'
 
-import * as middleware from '@/middleware'
 import { backupTrips } from '#handlers/trips/backupTrips'
 import { createTrip } from '#handlers/trips/createTrip'
 import { deleteTrip } from '#handlers/trips/deleteTrip'

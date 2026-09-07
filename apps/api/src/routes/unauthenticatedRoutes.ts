@@ -1,7 +1,6 @@
+import { getIndex } from '@api/handlers/health'
+import { asyncHandler } from '@api/handlers/utils'
 import express from 'express'
-
-import { getIndex } from '@/handlers/health'
-import { asyncHandler } from '@/handlers/utils'
 
 const router = express.Router()
 

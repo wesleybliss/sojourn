@@ -10,7 +10,6 @@
     "scripts": {
         "dev": "nodemon",
         "start": "dotenv -e ../../.env -- tsx api/index.ts",
-        "build": "node build.js",
         "check": "pnpm tsc --noEmit --skipLibCheck",
         "lint": "oxlint && eslint .",
         "lint:dry": "oxlint && eslint --fix-dry-run .",
