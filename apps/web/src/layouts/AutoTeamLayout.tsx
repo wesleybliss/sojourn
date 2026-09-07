@@ -12,7 +12,7 @@ const AutoTeamLayout = () => {
     )
     
     if (!currentTeamId) return (
-        <div className="flex flex-col w-full h-screen">
+        <div className="flex flex-col justify-center items-center w-full h-screen">
             <div className="mx-auto">
                 <Spinner />
             </div>
