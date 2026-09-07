@@ -1,4 +1,4 @@
-import { createSelector,createWire } from '@forminator/react-wire'
+import { createSelector, createWire } from '@forminator/react-wire'
 import { keys } from '@repo/shared/constants'
 import { ListViewMode, ListViewModes, ShengenData, Team, Theme } from '@repo/shared/types'
 import { calculateTotalDays } from '@repo/shared/utils'
