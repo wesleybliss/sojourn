@@ -47,8 +47,7 @@ const verifyFirebaseToken = async (request: Request): Promise<DecodedIdToken> =>
  * @returns Database user record
  * @throws HttpError For validation or conflict errors
  */
-const getOrCreateUser = async (firebaseUser: DecodedIdToken): Promise<UserSelect> => {
-    
+export const getOrCreateUser = async (firebaseUser: DecodedIdToken): Promise<UserSelect> => {
     const { uid: firebaseUid, email, name, picture } = firebaseUser
     
     if (!email)

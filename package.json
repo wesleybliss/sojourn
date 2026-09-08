@@ -61,8 +61,13 @@
         "typescript-eslint": "^8.59.4"
     },
     "dependencies": {
+        "ajv": "^8.20.0",
+        "dayjs": "^1.11.20",
         "drizzle-kit": "1.0.0-beta.22",
         "drizzle-orm": "1.0.0-beta.22",
-        "nitro": "3.0.260610-beta"
+        "firebase-admin": "^13.10.0",
+        "nanoid": "^5.1.11",
+        "nitro": "3.0.260610-beta",
+        "zod": "^4.4.3"
     }
 }

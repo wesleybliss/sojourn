@@ -39,7 +39,7 @@ backups/
 # Nitro / Vercel build output
 .vercel
 # Legacy esbuild API bundle output (removed by Nitro migration — do not commit)
-api/
+/api/
 .env*.local
 
 apps/api/src/data

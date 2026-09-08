@@ -74,7 +74,7 @@ const AppRoutes = () => {
                 
                 <Route element={<AppLayout />}>
                     
-                    <Route index element={<ToDo msg="1" />} />
+                    {/* <Route index element={<ToDo msg="1" />} /> */}
                     
                     <Route element={<TeamsProtectedLayout />}>
                         

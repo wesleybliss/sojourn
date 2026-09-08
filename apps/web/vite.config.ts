@@ -49,6 +49,13 @@ export default defineConfig(({ mode }) => {
     ],
     nitro: {
         serverDir,
+        // Pin the SPA template to the source index.html. Without this, Nitro
+        // auto-detects ./index.html and can pick apps/web/dist/index.html
+        // (stale build output) over the source file, which breaks dev with
+        // 404 /assets/* requests after any `vite build`.
+        renderer: {
+            template: path.resolve(rootDir, 'index.html'),
+        },
         // `@api` points at the API sources. The web client never imports it,
         // so sharing it globally (nitro aliases apply to every environment)
         // cannot collide with the client's `@/` alias above. This mirrors
