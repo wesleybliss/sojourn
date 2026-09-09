@@ -65,8 +65,6 @@ const PUT = async (req: Request, ctx: HandlerContext<PlaceParams>) => {
         
         const rawBody = await req.json()
         
-        console.log('wtf', ctx.params, rawBody)
-        
         const { placeId } = updatePlaceParamsSchema.parse(ctx.params)
         const body = updatePlaceBodySchema.parse(rawBody)
         

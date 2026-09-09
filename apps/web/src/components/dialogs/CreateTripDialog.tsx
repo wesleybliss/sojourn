@@ -21,6 +21,7 @@ import useCreateTripForm, { CreateTripForm, createTripFormSchema } from '@/hooks
 import { useCreateTripMutation } from '@/lib/queries/trip'
 import { useRouter } from '@/lib/router'
 import * as store from '@/store'
+import { cn } from '@/utils'
 
 const CreateTripDialog = () => {
     
@@ -34,7 +35,7 @@ const CreateTripDialog = () => {
     const createTripMutation = useCreateTripMutation()
     
     const createNewTrip = useCallback(async (value: CreateTripForm) => {
-        console.log('wtf', 'createNewTrip')
+        
         setIsCreatingTrip(true)
         
         try {
@@ -101,11 +102,17 @@ const CreateTripDialog = () => {
                                     Name
                                 </Label>
                                 <Input
+                                    className={cn({
+                                        'bg-red-500/10': field.state.meta.errors.length > 0,
+                                    })}
                                     type="text"
                                     name="name"
                                     value={field.state.value}
                                     onChange={e => field.handleChange(e.target.value)}
                                     onBlur={field.handleBlur} />
+                                <span className="text-xs text-red-300">
+                                    {field.state.meta.errors?.[0]?.message}
+                                </span>
                             </div>
                         )}
                     </form.Field>
@@ -125,7 +132,10 @@ const CreateTripDialog = () => {
                                     name="description"
                                     value={field.state.value}
                                     onChange={e => field.handleChange(e.target.value)}
-                                    onBlur={field.handleBlur} />
+                                    onBlur={field.handleBlur}
+                                    style={{
+                                        borderColor: field.state.meta.errors.length > 0 ? 'red' : 'initial',
+                                    }} />
                             </div>
                         )}
                     </form.Field>

@@ -25,7 +25,7 @@ export const updatePlace = async (
 ): Promise<void> => {
     
     try {
-        console.log('wtf', req.params, req.body)
+        
         const { placeId } = paramsSchema.parse(req.params)
         const body = bodySchema.parse(req.body)
         

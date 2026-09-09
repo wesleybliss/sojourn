@@ -20,7 +20,7 @@ export const placeNoteFormSchema = placeNoteInsertSchema
 export const updatePlaceFormSchema = z.object({
     name: z.string()
         .min(3, 'Name must be at least 3 characters')
-        .max(20, 'Name must be at most 32 characters'),
+        .max(32, 'Name must be at most 32 characters'),
     coverImageUrl: z.string().optional(),
     focus: z.string().optional(),
     notes: z.array(placeNoteFormSchema),

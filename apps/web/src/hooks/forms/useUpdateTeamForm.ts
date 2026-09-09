@@ -4,7 +4,7 @@ import { z } from 'zod'
 export const updateTeamFormSchema = z.object({
     name: z.string()
         .min(3, 'Name must be at least 3 characters')
-        .max(20, 'Name must be at most 32 characters'),
+        .max(32, 'Name must be at most 32 characters'),
     description: z.string().optional(),
 })
 

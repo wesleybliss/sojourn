@@ -5,7 +5,7 @@ export const createTripFormSchema = z.object({
     teamId: z.number().optional(),
     name: z.string()
         .min(3, 'Name must be at least 3 characters')
-        .max(20, 'Name must be at most 32 characters'),
+        .max(32, 'Name must be at most 32 characters'),
     description: z.string().optional(),
 })
 
@@ -23,10 +23,7 @@ const useCreateTripForm = (
         validators: {
             onChange: createTripFormSchema,
         },
-        onSubmit: async ({ value }) => {
-            console.log('wtfff')
-            onSubmit(value)
-        },
+        onSubmit: async ({ value }) => onSubmit(value),
     })
     
 }
