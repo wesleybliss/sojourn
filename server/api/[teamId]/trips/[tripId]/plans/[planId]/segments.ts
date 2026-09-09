@@ -97,7 +97,7 @@ const POST = async (req: Request, ctx: HandlerContext<CollectionParams>) => {
             return fail('Param endDate is required', 422)
         
         const [trip] = await db.select()
-            .from(schemas.plans)
+            .from(schemas.trips)
             .where(and(
                 eq(schemas.trips.teamId, teamId),
                 eq(schemas.trips.id, tripId),
