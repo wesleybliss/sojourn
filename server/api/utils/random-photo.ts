@@ -22,8 +22,10 @@ const POST = async (req: Request) => {
         
     } catch (e: unknown) {
         
-        if (e instanceof HttpError)
+        if (e instanceof HttpError) {
+            console.error('server/api/utils/random-photo', e.message, e.status)
             return fail(e.message, e.status)
+        }
         
         console.error(`Error getting random photo with topic ${topic}:`, e)
         return fail('Internal server error', 500)

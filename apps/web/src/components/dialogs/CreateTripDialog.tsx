@@ -34,7 +34,7 @@ const CreateTripDialog = () => {
     const createTripMutation = useCreateTripMutation()
     
     const createNewTrip = useCallback(async (value: CreateTripForm) => {
-        
+        console.log('wtf', 'createNewTrip')
         setIsCreatingTrip(true)
         
         try {

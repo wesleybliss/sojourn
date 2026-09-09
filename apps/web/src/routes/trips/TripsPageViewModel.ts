@@ -39,6 +39,7 @@ const TripsPageViewModel = (): TTripsPageViewModel => {
         value: boolean
         count: number
     }>({ value: false, count: 0 })
+    const hasUpdatedCoverPhotosRef = useRef<Set<ID>>(new Set())
     
     const router = useRouter()
     
@@ -113,7 +114,10 @@ const TripsPageViewModel = (): TTripsPageViewModel => {
             count: isUpdatingCoverImagesRef.current.count + 1,
         }
         
-        const tripsMissingCoverImage = trips.filter(it => !it.coverImageUrl?.length)
+        const tripsMissingCoverImage = trips.filter(it => (
+            !it.coverImageUrl?.length &&
+            !hasUpdatedCoverPhotosRef.current.has(it.id)
+        ))
         
         if (!tripsMissingCoverImage.length) {
             isUpdatingCoverImagesRef.current = { value: false, count: 0 }
@@ -121,6 +125,7 @@ const TripsPageViewModel = (): TTripsPageViewModel => {
         }
         
         const promises = tripsMissingCoverImage.map(it => {
+            hasUpdatedCoverPhotosRef.current?.add(it.id)
             return shuffleTripCoverPhotoMutation.mutateAsync({
                 tripId: it.id,
                 topic: it.name,
@@ -133,7 +138,7 @@ const TripsPageViewModel = (): TTripsPageViewModel => {
                 isUpdatingCoverImagesRef.current = { value: false, count: 0 }
             })
         
-    }, [isUpdatingCoverImagesRef, shuffleTripCoverPhotoMutation, trips])
+    }, [isUpdatingCoverImagesRef, hasUpdatedCoverPhotosRef, shuffleTripCoverPhotoMutation, trips])
     
     return {
         

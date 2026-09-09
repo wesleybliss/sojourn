@@ -12,6 +12,7 @@
         { "path": "./packages/shared" }
     ],
     "include": [
-        "eslint.config.ts"
+        "eslint.config.ts",
+        "drizzle.config.ts"
     ]
 }

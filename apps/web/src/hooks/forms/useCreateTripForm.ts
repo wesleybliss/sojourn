@@ -23,7 +23,10 @@ const useCreateTripForm = (
         validators: {
             onChange: createTripFormSchema,
         },
-        onSubmit: async ({ value }) => onSubmit(value),
+        onSubmit: async ({ value }) => {
+            console.log('wtfff')
+            onSubmit(value)
+        },
     })
     
 }

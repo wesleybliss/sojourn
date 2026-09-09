@@ -127,7 +127,7 @@ const DELETE = async (_req: Request, ctx: HandlerContext<TripParams>) => {
         const [trip] = await db.select()
             .from(schemas.trips)
             .where(and(
-                eq(schemas.teams.id, teamId),
+                eq(schemas.trips.teamId, teamId),
                 eq(schemas.trips.id, tripId),
             ))
         

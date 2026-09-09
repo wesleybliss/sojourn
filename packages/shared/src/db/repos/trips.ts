@@ -36,7 +36,7 @@ export class TripsRepository extends Repository<Trip, typeof schemas.trips> {
                     eq(schemas.userTeams.userId, userId),
                     eq(this.schema.teamId, teamId),
                 ))
-                .orderBy(desc(this.schema.id))
+                .orderBy(desc(this.schema.updatedAt))
             
             return trips.map(result => ({
                 ...result.trip,

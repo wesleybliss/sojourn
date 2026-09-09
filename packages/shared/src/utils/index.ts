@@ -135,6 +135,11 @@ export const getRandomUnsplashImageUrl = async (topic: string) => {
         
         const data = await res.json()
         
+        if (data?.errors?.[0]?.includes('No photos found.')) {
+            console.warn(`getRandomUnsplashImageUrl: no photos found for topic "${cleanTopic}"`)
+            return ''
+        }
+        
         return data.urls.regular
         
     } catch (e) {

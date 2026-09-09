@@ -112,27 +112,37 @@ export const useShuffleTripCoverPhoto = (): UseMutationResult<
     return useMutation({
         mutationFn: async ({ tripId, topic }: ShuffleTripCoverPhotoBody) => {
             
-            const photoResult = await fetchJSON<ApiResult<string | null>>('utils/random-photo', {
-                method: 'POST',
-                body: JSON.stringify({ topic }),
-            })
-            
-            if (!photoResult.data?.data) {
-                console.error('Failed to fetch new trip cover photo')
-                return { data: null, error: 'Failed to fetch new trip cover photo' } as ApiResult<Trip>
+            try {
+                
+                const photoResult = await fetchJSON<ApiResult<string | null>>('utils/random-photo', {
+                    method: 'POST',
+                    body: JSON.stringify({ topic }),
+                })
+                
+                // @todo this causes infinite loop if the actual 200 result finds no photos matching the topic
+                /* if (!photoResult.data?.data) {
+                    console.error('Failed to fetch new trip cover photo', { photoResult })
+                    return { data: null, error: 'Failed to fetch new trip cover photo' } as ApiResult<Trip>
+                } */
+                
+                const result = await fetchTeamJSON<Trip | null>(`trips/${tripId}`, {
+                    method: 'PUT',
+                    body: JSON.stringify({
+                        coverImageUrl: photoResult.data?.data ?? '',
+                    }),
+                })
+                
+                if (result.data)
+                    updateItemArray(store.trips, result.data)
+                
+                return result
+                
+            } catch (e) {
+                
+                console.error('useShuffleTripCoverPhoto#mutationFn', e)
+                throw e
+                
             }
-            
-            const result = await fetchTeamJSON<Trip | null>(`trips/${tripId}`, {
-                method: 'PUT',
-                body: JSON.stringify({
-                    coverImageUrl: photoResult.data.data,
-                }),
-            })
-            
-            if (result.data)
-                updateItemArray(store.trips, result.data)
-            
-            return result
             
         },
         onSuccess: (result: ApiResult<Trip | null>, variables) => {
