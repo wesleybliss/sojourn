@@ -29,6 +29,7 @@ const DatePicker = ({
     
     const value = useMemo(() => date ? dayjs(date) : undefined, [date])
     const month = useMemo(() => value ? new Date(value.year(), value.month()) : undefined, [value])
+    const endMonth = useMemo(() => dayjs().add(2, 'year').endOf('month').toDate(), [])
     
     return (
         
@@ -52,6 +53,7 @@ const DatePicker = ({
                     mode="single"
                     captionLayout="dropdown"
                     defaultMonth={month}
+                    endMonth={endMonth}
                     selected={value ? value.toDate() : undefined}
                     onSelect={(...args) => {
                         onSelect(args?.[0])
