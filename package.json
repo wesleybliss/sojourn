@@ -8,10 +8,10 @@
         "packages/*"
     ],
     "scripts": {
-        "dev:web": "pnpm --filter web dev",
+        "dev:web": "pnpm --filter @repo/web run dev",
         "build:web": "pnpm --filter web build",
-        "dev:api": "pnpm --filter api dev",
-        "dev": "pnpm dev:web",
+        "dev:api": "pnpm --filter @repo/api run dev",
+        "dev": "./bin/dev.sh",
         "build": "pnpm --filter @repo/shared build && pnpm --filter @repo/web build",
         "validate": "pnpm check && pnpm lint:fix",
         "check": "pnpm -r check",
