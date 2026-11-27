@@ -7,3 +7,5 @@ allowBuilds:
   protobufjs: true
   sharp: true
   unrs-resolver: true
+# pnpm 12 defaults this to 1440; that re-checks every lockfile entry on each command.
+minimumReleaseAge: 0
