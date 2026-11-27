@@ -1,3 +1,5 @@
+import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -13,6 +15,21 @@ const serverDir = path.resolve(repoRoot, 'server')
 
 dotenv.config({ path: path.join(repoRoot, '.env') })
 dotenv.config()
+
+const TAILSCALE_HOST = process.env.TAILSCALE_HOST || 'geekom-a7.ide-cherimoya.ts.net'
+const TAILSCALE_SHORT_HOST = TAILSCALE_HOST.split('.')[0]!
+
+const readCert = (name: string) =>
+    fs.readFileSync(path.join(os.homedir(), 'localhost/_certs', name))
+
+const httpsConfig = process.env.USE_LOCAL_HTTPS === 'true'
+    ? {
+        https: {
+            cert: readCert(`${TAILSCALE_HOST}.crt`),
+            key: readCert(`${TAILSCALE_HOST}.key`),
+        },
+    }
+    : {}
 
 const publicEnvKeys = [
     'VITE_DEBUG_ENABLED',
@@ -95,12 +112,16 @@ export default defineConfig(({ mode }) => {
         },
         define,
         server: {
+            ...httpsConfig,
             host: true,
             port: 3001,
+            allowedHosts: [TAILSCALE_SHORT_HOST, TAILSCALE_HOST],
         },
         preview: {
+            ...httpsConfig,
             host: true,
             port: 3001,
+            allowedHosts: [TAILSCALE_SHORT_HOST, TAILSCALE_HOST],
         },
         build: {
             outDir: 'dist',

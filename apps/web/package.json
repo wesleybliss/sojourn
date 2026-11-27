@@ -50,7 +50,7 @@
     "@svar-ui/react-core": "^2.5.1",
     "@svar-ui/react-gantt": "^2.6.1",
     "@tailwindcss/postcss": "^4.3.0",
-    "@tailwindcss/vite": "^4.3.0",
+    "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-form": "^1.33.0",
     "@tanstack/react-query": "^5.100.11",
     "@tanstack/react-query-devtools": "^5.100.11",
@@ -116,8 +116,8 @@
     "@types/react-dom": "^19.2.3",
     "@typescript-eslint/eslint-plugin": "^8.59.4",
     "@typescript-eslint/parser": "^8.59.4",
-    "@vitejs/plugin-react": "^6.0.2",
-    "@vitest/ui": "^4.1.8",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/ui": "^5.1.0",
     "autoprefixer": "^10.5.0",
     "classnames": "^2.5.1",
     "daisyui": "5.5.20",
@@ -146,9 +146,9 @@
     "stylelint-order": "^8.1.1",
     "tw-animate-css": "^1.4.0",
     "typescript": "6.0.3",
-    "vite": "^8.2.0",
+    "vite": "^8.3.8",
     "vite-tsconfig-paths": "^6.1.1",
-    "vitest": "^4.1.7"
+    "vitest": "^5.1.0"
   },
   "browserslist": [
     "last 2 Chrome versions",
