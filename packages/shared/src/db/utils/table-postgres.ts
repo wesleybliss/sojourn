@@ -72,7 +72,7 @@ export function createTablePostgres<
 }>
 
 // @ts-expect-error TS2394 — generic overload compatibility
-// eslint-disable-next-line no-redeclare
+
 export function createTablePostgres<
     TTableName extends string,
     TColumnsMap extends Record<string, AnyPgColumnBuilder | false>,
@@ -96,7 +96,7 @@ export function createTablePostgres<
     dialect: 'pg'
 }>
 
-// eslint-disable-next-line no-redeclare
+
 export function createTablePostgres(
     name: string,
     columns: Record<string, AnyPgColumnBuilder | false>,

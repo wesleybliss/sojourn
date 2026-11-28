@@ -21,7 +21,7 @@ export default function LoginForm() {
         try {
             
             await signInWithGoogle()
-            toast.success('Login successful!')
+            toast.success('Signed in successfully!')
             
             const returnTo = searchParams.get('returnTo')
             
@@ -51,8 +51,12 @@ export default function LoginForm() {
         
         <Card className="w-full max-w-md">
             
-            <CardHeader>
-                <CardTitle>Login</CardTitle>
+            <CardHeader className="justify-items-center text-center">
+                <img
+                    src="/logo.png"
+                    alt="Sojourn"
+                    className="mb-2 size-16 rounded-2xl shadow-sm"/>
+                <CardTitle className="text-2xl">Sign in</CardTitle>
                 <CardDescription>Sign in with your Google account</CardDescription>
             </CardHeader>
             
@@ -66,7 +70,7 @@ export default function LoginForm() {
                 </Button>
             </CardContent>
             
-            <CardFooter className="flex flex-col space-y-2 text-sm text-muted-foreground">
+            <CardFooter className="flex flex-col space-y-2 text-center text-sm text-muted-foreground">
                 <p>Sign in with your Google account to access your trips.</p>
             </CardFooter>
         

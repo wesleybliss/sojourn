@@ -26,7 +26,8 @@ const useEventSubscription = (
             
         }
         
-        // eslint-disable-next-line react-compiler/react-compiler
+        // Spread deps are intentional for event-specific subscriptions.
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [callback, eventName, ...dependencies]))
     
 }

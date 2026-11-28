@@ -69,7 +69,7 @@ export const tryCatch = <T, D = undefined>(
     
     try {
         return fn()
-    } catch (_e) { // oxlint-disable-line no-unused-vars
+    } catch {
         return defaultValue as D
     }
     

@@ -34,7 +34,9 @@ export interface CreatePlaceDialogProps {
     onConfirm: (item: GeonamesCity) => Promise<void>
 }
 
+// Invoked as a hook during render by SearchItemsDialog (stable call site).
 const useCitiesSearch = (filters: CreatePlaceDialogFilters) => (query: string) => {
+    // eslint-disable-next-line react-hooks/rules-of-hooks -- SearchItemsDialog calls this as a hook
     return useCitiesSearchQuery({
         query,
         ...filters,

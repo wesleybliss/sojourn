@@ -1,7 +1,8 @@
 import 'maplibre-gl/dist/maplibre-gl.css'
 
 import { cn } from '@repo/shared/utils'
-import maplibregl, { Marker, Popup } from 'maplibre-gl'
+import * as maplibregl from 'maplibre-gl'
+import { Marker, Popup } from 'maplibre-gl'
 import { useEffect,useRef } from 'react'
 
 const tileUrls = {

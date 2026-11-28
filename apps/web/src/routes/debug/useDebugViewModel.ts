@@ -220,9 +220,9 @@ const useDebugViewModel = (): TDebugViewModel => {
             for (const place of (placesData || [])) {
                 // We'll check if the place has coordsLat and coordsLng properties (optional)
                 // If they exist and are null, we geocode.
-                // Since we don't have the fields in the Place type, we'll cast to any to check.
-                const placeAny = place as any
-                if (('coordsLat' in placeAny && placeAny.coordsLat === null) || 
+                // Place may gain optional coords fields that aren't on the shared type yet.
+                const placeAny = place as Place & { coordsLat?: number | null; coordsLng?: number | null }
+                if (('coordsLat' in placeAny && placeAny.coordsLat === null) ||
                     ('coordsLng' in placeAny && placeAny.coordsLng === null)) {
                     placesToUpdate.push(place)
                 }
@@ -259,13 +259,13 @@ const useDebugViewModel = (): TDebugViewModel => {
     }
     
     // Helper function to update places with coordinates
-    const updatePlacesWithCoords = async (places: Place[]): Promise<any> => {
-        const results = []
+    const updatePlacesWithCoords = async (places: Place[]) => {
+        const results: Array<{ placeId: Place['id']; success: boolean; result?: unknown; error?: string }> = []
         for (const place of places) {
             try {
                 const geoResult = await geocode(place.name)
                 if (geoResult) {
-                    const updateData: any = {
+                    const updateData = {
                         id: place.id,
                         coordsLat: geoResult.lat,
                         coordsLng: geoResult.lng,
@@ -294,13 +294,13 @@ const useDebugViewModel = (): TDebugViewModel => {
     }
     
     // Helper function to update segments with coordinates
-    const updateSegmentsWithCoords = async (segments: Segment[]): Promise<any> => {
-        const results = []
+    const updateSegmentsWithCoords = async (segments: Segment[]) => {
+        const results: Array<{ segmentId: Segment['id']; success: boolean; result?: unknown; error?: string }> = []
         for (const segment of segments) {
             try {
                 const geoResult = await geocode(segment.name)
                 if (geoResult) {
-                    const updateData: any = {
+                    const updateData = {
                         id: segment.id,
                         coordsLat: geoResult.lat,
                         coordsLng: geoResult.lng,
