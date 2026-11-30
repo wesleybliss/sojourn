@@ -11,10 +11,8 @@
         "dev": "nodemon",
         "start": "dotenv -e ../../.env -- tsx api/index.ts",
         "check": "tsc6 --noEmit --skipLibCheck",
-        "lint": "eslint .",
-        "lint:dry": "eslint --fix-dry-run .",
-        "lint:fix": "eslint --fix .",
-        "validate": "pnpm check && pnpm lint:fix",
+        "lint": "eslint --fix .",
+        "validate": "pnpm check && pnpm lint",
         "test": "vitest"
     },
     "dependencies": {

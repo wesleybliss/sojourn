@@ -7,10 +7,8 @@
     "scripts": {
         "build": "tsc6 -b && tsc-alias -p tsconfig.json",
         "check": "tsc6 -p tsconfig.json",
-        "lint": "eslint .",
-        "lint:dry": "eslint --fix-dry-run .",
-        "lint:fix": "eslint --fix .",
-        "validate": "pnpm check && pnpm lint:fix",
+        "lint": "eslint --fix .",
+        "validate": "pnpm check && pnpm lint",
         "test": "vitest"
     },
     "exports": {

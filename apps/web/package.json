@@ -9,12 +9,9 @@
     "start": "vite preview --host --port 3001",
     "check": "tsc6 -p tsconfig.web.json",
     "lint": "pnpm lint:js && pnpm lint:css",
-    "lint:fix": "pnpm lint:js:fix && pnpm lint:css:fix",
-    "lint:js": "eslint .",
-    "lint:js:fix": "eslint --fix .",
-    "lint:css": "stylelint --report-needless-disables --report-invalid-scope-disables --cache --cache-location 'node_modules/cache/.stylelintcache' './src/**/*.css'",
-    "lint:css:fix": "stylelint --report-needless-disables --report-invalid-scope-disables --cache --cache-location 'node_modules/cache/.stylelintcache' --fix './src/**/*.css'",
-    "validate": "pnpm check && pnpm lint:fix"
+    "lint:js": "eslint --fix .",
+    "lint:css": "stylelint --report-needless-disables --report-invalid-scope-disables --cache --cache-location 'node_modules/cache/.stylelintcache' --fix './src/**/*.css'",
+    "validate": "pnpm check && pnpm lint"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.9",
