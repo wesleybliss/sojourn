@@ -25,7 +25,7 @@ const useNavbarLinks = (
         if (!user || !trips)
             return [
                 ['/', 'Home'],
-                ['/login', 'Login'],
+                ['/login', 'Sign in'],
                 ['/signup', 'Sign Up'],
             ]
         

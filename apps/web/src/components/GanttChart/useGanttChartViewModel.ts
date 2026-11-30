@@ -22,7 +22,7 @@ export type TGanttChartViewModel = {
     isDarkMode: boolean
     
     // Memos
-    svarTasks: any[]
+    svarTasks: ITask[]
     
     // Methods
     handleFullScreenToggleClick: (toggle: () => void) => void
@@ -64,7 +64,7 @@ const useGanttChartViewModel = <T extends GanttChartItemPrimitive>({
         
     }), [items, startDateKey, endDateKey])
     
-    const handleUpdateTask = useCallback((task: ITask | null, event: any) => {
+    const handleUpdateTask = useCallback((task: ITask | null, event: { id: ITask['id'] }) => {
         
         if (!enabled) return false
         
@@ -87,7 +87,7 @@ const useGanttChartViewModel = <T extends GanttChartItemPrimitive>({
         
     }, [enabled])
     
-    const handleDragTask = useCallback((task: ITask | null, event: any) => {
+    const handleDragTask = useCallback((task: ITask | null, event: { id: ITask['id']; inProgress?: boolean }) => {
         
         if (!enabled) return false
         
@@ -113,7 +113,7 @@ const useGanttChartViewModel = <T extends GanttChartItemPrimitive>({
         
     }, [enabled])
     
-    const handleAddTask = useCallback((event: any) => {
+    const handleAddTask = useCallback((event: { task: ITask }) => {
         
         if (!enabled) return false
         
@@ -132,7 +132,7 @@ const useGanttChartViewModel = <T extends GanttChartItemPrimitive>({
         
     }, [enabled])
     
-    const handleDeleteTask = useCallback((event: any) => {
+    const handleDeleteTask = useCallback((event: { id: ITask['id'] }) => {
         
         if (!enabled) return false
         

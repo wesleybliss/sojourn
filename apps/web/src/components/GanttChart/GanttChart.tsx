@@ -14,7 +14,7 @@ export interface GanttChartProps<T extends GanttChartItemPrimitive> extends Gant
     onRenderName?: (name: string, item: T) => ReactNode
 }
 
-const GanttChart = <T extends GanttChartItemPrimitive,>({
+const GanttChart = <T extends GanttChartItemPrimitive>({
     items,
     setItems,
     startDateKey,

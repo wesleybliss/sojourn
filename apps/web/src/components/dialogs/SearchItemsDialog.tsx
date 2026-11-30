@@ -35,7 +35,7 @@ interface SearchItemsDialogProps<T extends ItemWithId> {
     renderItem: (item: T) => ReactNode
 }
 
-const SearchItemsDialog = <T extends ItemWithId,>({
+const SearchItemsDialog = <T extends ItemWithId>({
     className = '',
     open = false,
     setOpen = () => {},

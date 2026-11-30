@@ -34,6 +34,27 @@ export default {
                     'plugin',
                     'theme',
                     'custom-variant',
+                    'source',
+                    'utility',
+                    'variant',
+                ],
+            },
+        ],
+        // Stylelint 18 validates at-rule preludes against CSS specs; Tailwind
+        // @apply utility lists are not valid CSS Mixins preludes.
+        'at-rule-prelude-no-invalid': [
+            true,
+            {
+                ignoreAtRules: [
+                    'apply',
+                    'tailwind',
+                    'theme',
+                    'plugin',
+                    'source',
+                    'utility',
+                    'variant',
+                    'custom-variant',
+                    'reference',
                 ],
             },
         ],

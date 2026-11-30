@@ -10,8 +10,12 @@ import {
     DropdownMenu,
     DropdownMenuContent,
     DropdownMenuGroup,
-    DropdownMenuItem, DropdownMenuLabel, DropdownMenuPortal, DropdownMenuSub,
-    DropdownMenuSubContent, DropdownMenuSubTrigger,
+    DropdownMenuItem, 
+    DropdownMenuLabel, 
+    DropdownMenuPortal, 
+    DropdownMenuSub,
+    DropdownMenuSubContent, 
+    DropdownMenuSubTrigger,
     DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 import { useShuffleTripCoverPhoto } from '@/lib/queries/trip'
